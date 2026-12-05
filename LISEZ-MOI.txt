@@ -1,0 +1,566 @@
+DECIF — VERSION BÊTA (essai) — BÊTA 1 du 05/12/2026 (base V40)
+=====================================================================
+
+POUR JB — OÙ LA METTRE EN LIGNE
+- Publier TOUT le contenu de ce zip dans un SOUS-DOSSIER « beta » du dépôt :
+  https://cbatconsulting.github.io/PV-Chaudiere/beta/
+- NE PAS toucher à la version normale (racine du dépôt) : l'équipe continue avec elle.
+- La bêta a ses propres réglages (mémoire, installation, icône orange « BÊTA ») : elle ne mélange rien avec la version normale.
+
+POUR FLORENT — CE QUI CHANGE DANS LA BÊTA 1
+- Bureau : l'accueil devient la liste des CLIENTS (classés À faire / En attente du client / Planifié / Terminé, avec recherche).
+- « ➕ Nouveau client » : fiche sans aucun champ obligatoire (coordonnées, étage, accès, contact sur place, facturation, n° Extrabat, notes).
+- Puis on choisit le service avec les boutons habituels : tous les questionnaires actuels s'ouvrent, client déjà rempli.
+- Chaque client garde SON questionnaire : on peut passer d'un client à l'autre et le retrouver comme on l'a laissé (bandeau bleu en haut : « Étapes » / « ← Clients »).
+- Étapes du dossier : circuit A (prix sûr : devis → payé → planifié → fait → facturé) ou circuit B (travaux : estimatif → pré-visite gratuite → relecture → définitif → acompte → pose → facturé). En Bêta 1, on avance les étapes à la main.
+- Pendant la bêta, la liste des clients reste sur l'ordinateur où on l'utilise : un seul poste.
+- Limite Bêta 1 : les photos prises dans le questionnaire ne sont pas gardées quand on change de client (à venir).
+
+À VENIR
+- Bêta 2 : PDF mission à déposer dans Extrabat (le lien ouvre le questionnaire déjà rempli, réponses « proposé par le bureau »), étapes qui avancent toutes seules.
+- Bêta 3 : retour du technicien, comparaison avant / après, catalogue plomberie sanitaire.
+
+
+DECIF — Questionnaire de pré-visite et devis (chaudière, chauffe-eau gaz et électrique) — VERSION 40 (04/12/2026)
+=====================================================================
+
+NOUVEAU EN VERSION 40 (04/12/2026)
+- Chaudière : une seule tuile « Chaudière », puis deux boutons « 🔥 À gaz » / « ⚡ Électrique » (au bureau : « Chaudière à gaz » / « Chaudière électrique »). Électrique : pas de gaz, pas de fumées, pas de Dekra ni de Visa PG, TVA 10 %.
+- Catalogue : Gretel SCAV 6 / 9 / 12 et DCSV 15 / 18 / 21 / 24 (prix publics, DCSV18 au prix DECIF 2 500 € HT, achat 1 943,50 €), Bosch Tronic Heat 3500 9 / 18 / 24 kW (prix publics Cedeo). Prix de vente modifiable.
+- Puissance conseillée (calcul de l'étape 4 ou saisie) : alerte et mention « posée à la demande expresse du client » si la chaudière est moins puissante.
+- Électricité calculée et inscrite sur le devis : intensité par phase, câble, disjoncteur, différentiel 30 mA, abonnement conseillé (tableau Gretel).
+- Forfait main-d'œuvre 1 950 € HT modifiable, prestations à cocher / décocher + texte libre ; fournitures à cocher (quantité et prix modifiables) + lignes libres.
+- PDF « 2 - … Devis remplacement chaudiere electrique », « 3 - … Fiche preparation INTERNE » (marge si le prix d'achat est connu) et, le jour de la pose, « 4 - … PV de reception et mise en service » avec signatures.
+- Conditions du devis électrique à jour : assurance AXA (contrat 0000021468216804), mention TVA certifiée par le client (plus d'attestation Cerfa), médiateur à compléter.
+- Exemple de référence : M. Dominique LACOURT, Gretel DCSV18 — 5 861,39 € HT / 6 447,53 € TTC.
+
+NOUVEAU EN VERSION 39
+- Choix de la chaudière simplifié (demande de Djilali) : plus de liste « Type d'appareil » à remplir avant. On choisit la marque, puis directement le modèle dans une seule liste rangée en deux groupes « Basse température » et « Condensation ». Le type se remplit tout seul.
+- Noms courts dans la liste (ex. « ThemaPlus Bas-NOx V 25 · VMC · micro-accu · 18 kW ») ; le détail reste dans la fiche sous la liste.
+- Les modèles qui correspondent à la sortie des fumées cochée (VMC, cheminée, ventouse) sont en haut de leur groupe.
+- Rien n'est interdit : plus de ⛔ / ⚠️ ni de rouge dans la liste. Le cadre « La chaudière convient-elle ? » reste sous la chaudière choisie, comme un conseil.
+
+NOUVEAU EN VERSION 38 (comprend aussi tout ce qui était prévu pour la 37)
+- Salle de bains : vraie grille. Le client choisit son projet (rénovation, baignoire -> douche, italienne, meuble, WC, carrelage), la surface, le matériel, le délai. Le technicien a en plus la grille complète : dépose et gravats, sol, murs / faïence, douche, baignoire, meuble et WC, plomberie, électricité (volumes, VMC), contraintes du chantier et mesures (longueur, largeur, hauteur, m² de faïence et de sol). Tout part dans le PDF envoyé au bureau. Photos adaptées (pièce, baignoire / douche, sous le lavabo, sol, VMC et prises).
+- Salle de bains, technicien : PLAN DE LA PIÈCE. On entre, mur A = le mur de gauche, puis on tourne vers la droite (B, C, D…, murs en plus pour une pièce en L). Longueur de chaque mur en cm + hauteur sous plafond. Puis on place porte, fenêtre, arrivées d'eau froide / chaude, évacuations, WC, VMC, prises, baignoire, douche, meuble : sur quel mur, à combien du coin gauche, à quelle hauteur. L'appli dessine le plan vu de dessus et chaque mur de face, vérifie que le plan se referme, calcule le sol et les murs en m² (porte et fenêtre déduites) et remplit les mesures. Le plan part dans le PDF du bureau.
+- Chaudière / chauffe-bain, étape Désembouage : case « Filtre à boue magnétique » (réf. Cedeo 4934594, 129,70 € TTC, pose comprise). Il apparaît en ligne à part sur le devis (avant, s'il était tapé dans « Matériel spécifique EAU », il disparaissait dans le forfait « Matériel de plomberie »).
+- Étape 9 « Rinçage / désembouage » : par défaut RINÇAGE OFFERT (ligne « Rinçage de l'installation de chauffage — OFFERT » sur le devis). Désembouage (350 € HT) ou Rien restent possibles.
+- Étape 7 Régulation : le thermostat n'est jamais obligatoire. La liste ne propose que les thermostats qui vont avec la chaudière choisie ; « Rien sur le devis » = pas de ligne. Trois choix : En option / Inclus / Le client n'en veut pas (ligne d'information sans prix sur le devis, rappel de l'obligation 2030).
+- Chaudière basse température raccordée à la VMC gaz : le devis n'annonce plus « Ramonage du conduit par le dessous » (pas de conduit à ramoner).
+- NOUVELLES CHAUDIÈRES (prix publics Cedeo du 30/11/2026, ligne « TVX et fourniture ») : marque Saunier Duval ajoutée (ThemaClassic et ThemaPlus Bas-NOx cheminée / VMC ; ThemaFast, ThemaPlus, M-Condens, H-Flex, Thema AS, Semia AS, IsoMax à condensation), ELM Égalis à condensation (Condens Plus + ballon 120 L, GVSC, iCondens 15 / 22), Frisquet (Hydromotrix Tradition / Evolution / Compact basse température cheminée ou VMC, Hydroconfort Condensation 20 kW ballon 50 L et solaire, Prestige 20 kW ballon 80 L). Chaque modèle a sa fiche (pose, eau chaude, débit, raccordement, classe, dimensions) et son lien Cedeo.
+- Dosserets / tubulures : Saunier Duval (tubulures de remplacement SD, Acléis, GLM, Celtic, Nectra, Mira ; plaques Thema / Semia, 1ère installation, IsoMax), Égalis (1ère installation, GS6, Condens Plus ballon). Choisis automatiquement selon l'ancienne chaudière.
+- Cadre « La chaudière convient-elle ? » sous la chaudière choisie : EN ROUGE si elle ne convient pas (puissance trop faible pour les déperditions, chauffage seul sans eau chaude, 2 salles de bains ou plus avec moins de 14 l/min sans ballon, version VMC / cheminée qui ne correspond pas à la sortie des fumées), en orange si c'est juste (puissance, nombre de radiateurs, débit). Dans la liste, les modèles qui ne conviennent pas sont marqués ⛔, ceux à vérifier ⚠️.
+- Plus de mots « chaudière » dans les demandes qui n'en ont pas : « Adresse des travaux » (salle de bains, plomberie, autres travaux), « Adresse du chauffe-eau » (chauffe-eau électrique).
+- Radiateurs : chaque radiateur a son type (eau chaude, électrique, sèche-serviettes électrique, eau chaude ou mixte) et on peut remplacer, ajouter ou déplacer. Le chauffage individuel / collectif et le tuyau ne sont demandés que s'il y a de l'eau chaude. Électrique : sortie de câble existante, prise à remplacer ou ligne à créer (signalée « à chiffrer à part » sur le devis). Prix Atlantic Cedeo (Sokio, Agilia+, Nirvana+, 2012, Adelis, Doris) sur la ligne « TVX et fourniture ». Pas de vidange ni de matériel de plomberie sur le devis quand tout est électrique.
+
+NOUVEAU EN VERSION 36 (29/11/2026)
+----------------------------------
+- Android : quand on touche un bouton « Photo », l'appli demande maintenant
+  « 📷 Prendre une photo » ou « 🖼️ Choisir dans la galerie ». Avant, les Android récents
+  ouvraient seulement la galerie (sans appareil photo). iPhone : inchangé.
+- Technicien Omar HABOUD ajouté à la liste (mail omar@decif.fr).
+- Bureau : « Plage horaire » sous la date du RDV (8h-10h, 10h-12h, 14h-16h, 16h-18h ou une
+  heure). Nouveau bouton « ✉️ Envoyer au technicien par mail » (pré-visite, entretien,
+  dépannage, travaux) : ouvre Gmail avec le mail prêt, adressé au technicien choisi
+  (djilali@ / yanis@ / omar@decif.fr). Objet : « RDV 02/12/2026 8h-10h – DUPONT Marie –
+  Courbevoie – Entretien sous contrat ». Texte : adresse, accès, personne sur place, demande
+  et le lien qui ouvre la fiche du technicien déjà remplie (plus besoin de déposer le PDF).
+- sw.js : decif-previsite-v36-2026-11-29. Remplacer TOUS les fichiers.
+
+NOUVEAU EN VERSION 35 (28/11/2026)
+----------------------------------
+- Nouvelle grille d'entretien (TTC, particulier, logement de plus de 2 ans) :
+                                   visite    contrat
+  Basse température seule           125 €     150 €
+  Basse température + ballon intégré 160 €    185 €
+  Condensation seule                145 €     170 €
+  Condensation + ballon intégré     160 €     185 €
+  UPEC (BT ou condensation)         195 €     240 €
+  Chauffe-bain                      115 €     140 €
+  Chauffe-eau électrique              -       120 €
+  Ramonage 69 €. Logement neuf ou local professionnel : TVA 20 % (HT x 1,2).
+- TVA : le taux dépend du local, pas de qui paie. Le choix « Société » s'appelle maintenant
+  « Local professionnel (bureaux, commerce) ». Syndic, agence ou SCI qui paie pour un
+  logement de plus de 2 ans : choisir « logement de plus de 2 ans » (5,5 % ou 10 %).
+- Ballon intégré compris dans le prix (contrôle du vase sanitaire, soupape / groupe de
+  sécurité, raccords, température, anode en visuel) ; pannes d'eau chaude couvertes par le
+  contrat (pièces en plus). Ballon inconnu : prix de base + cadre « si ballon intégré :
+  … ; UPEC : … ; confirmé par le technicien ».
+- sw.js : decif-previsite-v35-2026-11-28. Remplacer TOUS les fichiers.
+
+COMPLÉMENTS VERSION 34 (26/11/2026)
+----------------------------------
+- Bureau : cadre « 👤 Sur place : occupant ou contact » (nom + téléphone) quand ce n'est pas le
+  client. Repris avec l'étage, l'ascenseur et les codes d'accès sur : la fiche Visite d'entretien
+  du technicien (cadre « 🔑 Accès au logement »), la pré-visite, les demandes de travaux /
+  dépannage, le PDF pour le technicien et le devis d'entretien.
+- Facturation différente (décocher « Adresse de facturation identique ») : Qui paie ?
+  (propriétaire bailleur / agence, syndic, gestionnaire / autre), nom du payeur (ex. Syndic
+  CITYA KST) et son adresse = cadre de droite sur le devis (nom / rue / CP VILLE).
+  Cadre de gauche « Adresse intervention » : nom / rue / CP VILLE (sans étage).
+  Le type de payeur (agence, propriétaire…) est écrit dans l'encart « Références du dossier ».
+- Aucun numéro de téléphone du client ni du gestionnaire sur les devis et propositions de
+  contrat (ils restent sur le PDF pour le technicien).
+  Encart « Références du dossier » sous les adresses : propriétaire (si connu), réf. dossier
+  (KST…), affaire gérée par (nom choisi dans la liste ou tapé : la liste retient les noms
+  déjà utilisés sur ce poste) + tél / e-mail, logement occupé par. Repris dans la fiche du
+  technicien (payeur).
+- « Téléphone occupant » s'appelle maintenant « Téléphone du client ».
+- sw.js : decif-previsite-v34-2026-11-26 (ancienne). Remplacer TOUS les fichiers.
+
+NOUVEAU EN VERSION 34 (24/11/2026)
+----------------------------------
+- Dépannage SOUS CONTRAT : rien dans l'appli. Tout se fait dans Extrabat (vérifier le contrat,
+  fiche d'intervention + bon de commande pour le technicien, agenda).
+- Dépannage HORS CONTRAT : lien client (SMS / mail) : 3 photos demandées (l'appareil, le code
+  erreur affiché, la pression d'eau) + son devis de dépannage en ligne : 145,45 € HT + TVA 10 %
+  = 160,00 € TTC ; si une réparation demande un devis, 80 € TTC en sont déduits. Le client peut
+  accepter le devis (case à cocher) et donner ses disponibilités, ou juste envoyer ses photos.
+  Le bureau reçoit « DEMANDE DE DÉPANNAGE » en PDF (devis accepté ou non).
+- Bureau : chaque famille rappelle en haut « D'abord : chercher le client dans Extrabat ».
+  Chauffe-eau électrique : pas de dépannage (contrat, devis de remplacement, autres travaux).
+- Bureau : bouton « 📄 PDF pour le technicien (à déposer dans Extrabat) » dans l'Entretien,
+  le Dépannage hors contrat, et les demandes de travaux / photos. Une page avec les infos du
+  client et un gros bouton qui ouvre la fiche du technicien déjà remplie. À déposer dans :
+  entretien = dossier CONTRATS ; chaudière / chauffe-bain = DOSSIER CHAUDIERE ; le reste = DOSSIER CHANTIER.
+- (V33, si elle n'a pas été mise en ligne : tout est repris ici.)
+- sw.js : decif-previsite-v34-2026-11-24. Remplacer TOUS les fichiers.
+
+NOUVEAU EN VERSION 33 (24/11/2026)
+----------------------------------
+- Bureau > Chaudière (et Chauffe-eau gaz) : nouveau bouton « 📷 Demander photos + marque au
+  client ». Remplir nom + téléphone ou mail, puis « Lien client pour SMS / mail ». Le client
+  choisit la marque, dit si elle fait l'eau chaude, le type de tuyau de fumée, l'âge, pourquoi
+  la changer, et prend ses photos guidées (appareil, étiquette, tuyau de fumée, tuyaux dessous,
+  pièce, thermostat, compteur gaz). Le bureau reçoit « 1 - NOM - Demande remplacement chaudiere »
+  et prépare le devis estimatif sans se déplacer pour rien.
+- sw.js : decif-previsite-v33-2026-11-24. Remplacer TOUS les fichiers.
+
+NOUVEAU EN VERSION 32 (24/11/2026)
+----------------------------------
+- Reprend tout ce qui a été ajouté à la V31 après sa mise en ligne :
+  famille Chaudière = 1. Dépannage, 2. Entretien / contrat (sous contrat ou hors contrat),
+  3. Devis : remplacer la chaudière (client sous contrat ou non), AUTRES TRAVAUX ;
+  bouton « Ouvrir le questionnaire (client sous contrat) » ; proposition de contrat
+  « sous réserve de conformité » ; prix exacts à 20 % ; 89 € partout.
+- Textes des tuiles de l'accueil mis à jour (Chaudière : dépannage, entretien / contrat,
+  remplacement, travaux).
+- sw.js : decif-previsite-v32-2026-11-24. Remplacer TOUS les fichiers.
+
+NOUVEAU EN VERSION 31 (21/11/2026)
+----------------------------------
+- Bureau, Entretien : quand l'appareil, le ballon et le logement sont remplis, le lien
+  « Copier le lien pour mail / SMS » ouvre directement le DEVIS À SIGNER chez le client
+  (pas de questions, photos facultatives) : il choisit visite ou contrat, donne ses
+  disponibilités et signe.
+- Les prix « visite ponctuelle » et « contrat » affichés suivent le ballon choisi
+  (ex. condensation avec ballon intégré : 155 / 205 €).
+- Fiche interne : « entretien impossible = 89 € TTC de déplacement (ligne TVX et fourniture) ».
+- Pages client et technicien : quand il manque une information (téléphone, code postal,
+  étage…), un bandeau rouge s'affiche en haut de l'écran, le champ à remplir est entouré
+  en rouge et le curseur s'y place (le téléphone vibre).
+- Logement neuf ou société (TVA 20 %) : prix TTC exact = HT × 1,2 au centime (plus d'arrondi
+  à 5 €). Ex. contrat basse température 136,36 € HT = 163,63 € TTC ; ramonage 62,73 € HT = 75,28 € TTC.
+- Le lien client garde aussi le ramonage choisi au bureau ; pas de « M./Mme » devant une société.
+- Accueil Bureau > famille > Entretien > « Le client a un contrat ? » Oui : nouveau bouton
+  « Ouvrir le questionnaire (client sous contrat) » : remplir depuis la fiche Extrabat, puis
+  « Copier le lien de la visite pour le technicien » (pas de devis à envoyer).
+  + bouton « Il veut aussi un devis : remplacer la chaudière » (fiche pré-visite bureau).
+  Familles Chaudière, Chauffe-eau gaz, Chauffe-eau électrique : 1. Dépannage, 2. Entretien / contrat
+  (sous contrat ou hors contrat), 3. Devis de remplacement (client sous contrat ou non), puis
+  AUTRES TRAVAUX (désembouage, robinet gaz, thermostat, fuite… : description + photos).
+- Proposition de contrat : titre « Proposition de contrat N° » + cadre « sous réserve de conformité ».
+- sw.js : decif-previsite-v31-2026-11-21.
+
+NOUVEAU EN VERSION 30 (21/11/2026)
+----------------------------------
+- Le numéro de version est de nouveau visible en bas de l'écran d'accueil
+  (« DECIF — Version 30 — 21/11/2026 »), côté Bureau comme côté Technicien.
+- Technicien : nouvelle fiche « Visite d'entretien » (accueil Technicien, ou lien
+  envoyé par le bureau avec le bouton « Copier le lien de la visite pour le technicien ») :
+  points de contrôle (arrêté 2009 modifié 2022), mesure de CO, anomalies A1 / A2 / DGI,
+  conseils, installation gaz, ramonage (certificat joint), passage au contrat sur place,
+  signatures, puis attestation PDF envoyée au client et à contact@decif.fr.
+  Si le client demande un devis : boutons « Le client veut un devis » en bas de la fiche,
+  le questionnaire s'ouvre déjà rempli (les anomalies sont reprises).
+- Dépannage : uniquement chaudière et chauffe-eau gaz (chauffe-bain). Radiateurs,
+  chauffe-eau électrique, plomberie, salle de bains, autres travaux = devis seulement.
+- Mise en ligne : remplacer TOUS les fichiers (index.html, entretien.html, sw.js…).
+  La ligne VERSION de sw.js est déjà changée (decif-previsite-v30-2026-11-21).
+
+1. POUR LE WEBMASTER : MISE EN LIGNE
+------------------------------------
+- Déposer TOUS les fichiers de ce dossier, tels quels, dans un même dossier du site,
+  par exemple : https://www.decif.fr/questionnaire/
+- Le site doit être en HTTPS (obligatoire pour le fonctionnement sans internet).
+- Fichiers : index.html, sw.js, manifest.webmanifest, pdf-lib.min.js,
+  icon-192.png, icon-512.png, apple-touch-icon.png, entete_decif.jpg, logos_decif.jpg (ce fichier LISEZ-MOI.txt est facultatif).
+- Mise à jour du questionnaire : remplacer index.html, puis dans sw.js changer la ligne
+  VERSION (par exemple ...-2 au lieu de ...-1) pour que les téléphones prennent la nouvelle version.
+
+2. POUR LE TECHNICIEN : INSTALLATION (une seule fois, avec internet)
+--------------------------------------------------------------------
+iPhone / iPad :
+  1. Ouvrir le lien du questionnaire dans Safari.
+  2. Toucher Partager (carré avec flèche), puis « Sur l'écran d'accueil », puis « Ajouter ».
+  3. Toujours ouvrir le questionnaire depuis l'icône « DECIF Visite ».
+Android :
+  1. Ouvrir le lien dans Chrome.
+  2. Menu ⋮ puis « Installer l'application » (ou « Ajouter à l'écran d'accueil »).
+  3. Toujours ouvrir le questionnaire depuis l'icône « DECIF Visite ».
+
+Après cette installation, le questionnaire fonctionne sans internet.
+
+3. AU BUREAU, QUAND LE RENDEZ-VOUS EST CONFIRMÉ (recommandé)
+--------------------------------------------------------------
+  En bas du questionnaire : « Bureau : préparer une pré-visite ». Saisir nom, code client
+  Extrabat, adresse d'intervention (et de facturation si différente), date du RDV.
+  « Créer le PDF » → déposer le PDF PREVISITE_... dans le porte-documents du client.
+  Chez le client, le technicien ouvre ce PDF (avec réseau) et touche « OUVRIR LE QUESTIONNAIRE » :
+  nom et adresses sont déjà remplis et verrouillés.
+
+4. CHEZ LE CLIENT
+-----------------
+  1. Ouvrir l'icône « DECIF Visite » et remplir la fiche.
+     La saisie est gardée sur le téléphone, même si l'app se ferme.
+  2. Toucher « ENREGISTRER LE DOSSIER (PDF) ». Deux PDF sont créés :
+     - ..._DEVIS_CLIENT.pdf : devis DECIF (en-tête, n° PV-date-heure, mentions légales, IBAN,
+       bon pour accord) + conditions de vente + compte rendu de visite d'une page.
+     - ..._PREPARATION_INTERNE.pdf : devis à recopier dans Extrabat, matériel à préparer,
+       à prévoir sur place. C'est aussi ce PDF qui sert à « Reprendre un dossier ».
+  3. Le menu Partager s'ouvre : choisir « Mail » et envoyer les 2 PDF à travaux@decif.fr.
+     Le bureau vérifie et envoie au client le PDF DEVIS_CLIENT + la notice de la chaudière
+     (bibliothèque Extrabat). Si le client signe : recopier sur le bon de commande Extrabat.
+  4. Pour le client suivant : « Nouveau client ».
+
+Modifier un dossier : « Reprendre un dossier (PDF) », choisir le PDF PREPARATION_INTERNE, corriger, réenregistrer.
+Ce PDF interne contient toutes les données du questionnaire (elles serviront aussi à la
+création automatique du devis Extrabat quand l'accès API sera disponible).
+
+5. À SAVOIR
+-----------
+- Sans internet, tout fonctionne (remplissage, devis, PDF). Seul l'envoi dans Extrabat
+  demande du réseau, comme l'app Extrabat elle-même.
+- La saisie en cours est stockée sur le téléphone uniquement : enregistrer le PDF
+  avant de toucher « Nouveau client ».
+
+NOUVEAU EN VERSION 3 et 4
+- Bouton « Fin de chantier » : PV de réception (modèle PROFEEL), fiche de mise en service, autocontrôle PG (Fiche Visa Qualité 2026 officielle remplie), fiche pour le certificat Dekra (CC2), photos.
+- Nouveau fichier à mettre en ligne avec les autres : visa_qualite_habitation.pdf
+- Version 4 : la fiche « Fin de chantier » se vide quand on charge un autre client (bandeau d'avertissement si ce n'est pas le bon) ; objet du mail pré-rempli « FIN DE CHANTIER - NOM - adresse - date ».
+- Le PDF FIN_CHANTIER_BUREAU commence par une page de garde « DOSSIER FIN DE CHANTIER - BUREAU » (résumé + à faire), puis Dekra, contrôles, photos, et la copie des documents du client.
+- Fin de chantier : photos par rubrique (chaudière, fumisterie, gaz, électricité, eau/condensats, autres), rangées sous leur titre dans FIN_CHANTIER_BUREAU ; la page de garde signale les rubriques sans photo.
+- Photos de la visite prises dans l'appli (ancienne chaudière, fumisterie, aération, tableau électrique / 30 mA, test de terre), rangées par rubrique en bas de la fiche de préparation ; elles reviennent avec « Reprendre un dossier ». En fin de chantier : photos chaudière installée, tableau électrique (30 mA faite ou non) et carte de garantie remise, en bas du PDF du bureau.
+- « Autres photos » avec légende (visite et fin de chantier), autant qu'on veut.
+- 4e PDF en fin de chantier : DOSSIER_CONTROLE (page de garde, Fiche Visa Qualité PG, fiche CC2, PV + mise en service, photos avant / après) à donner au contrôleur en cas d'audit.
+- Version 5 : « Nouveau client » vide bien la fiche ; case date alignée sur iPhone ; nouveau sous-titre.
+- Version 6 : si le technicien modifie chez le client une info préparée par le bureau (nom, adresse, téléphone, e-mail, étage, ascenseur, codes d'accès, facturation), un encadré rouge « À METTRE À JOUR DANS EXTRABAT » liste ancien -> nouveau en tête de la fiche de préparation, et l'objet du mail commence par « ⚠ MAJ EXTRABAT ». Les corrections du technicien ne sont plus écrasées si l'appli se recharge.
+- Noms des PDF : « NOM Prénom - Document - JJ-MM-AAAA.pdf » (Previsite a ouvrir par le technicien, Devis remplacement chaudiere, Fiche preparation INTERNE, PV de reception, Autocontrole Visa Qualite PG, Fin de chantier BUREAU, Dossier de controle).
+- Devis valable 3 mois (date « jusqu'au » calculée à +3 mois) ; phrase « Notice crédit d'impôts » supprimée des conditions de vente.
+- Correction : la fiche de préparation avec photos se recharge (Fin de chantier / Reprendre un dossier) ; les photos sont dans une pièce jointe du PDF (les fiches V5 déjà créées se rechargent aussi).
+- Fiche de préparation : bouton orange « JOUR DE LA POSE : OUVRIR LA FIN DE CHANTIER » (lien, comme la pré-visite) : l'appli s'ouvre sur la fin de chantier avec client, adresse, chaudière, raccordement, étage, 30 mA déjà remplis, sans téléchargement (sans les photos de la visite). « Charger la fiche de préparation » reste possible.
+- Fiche Visa Qualité plus rapide : bouton « TOUT VALIDER D'UN COUP », rubriques repliées avec leur état (✅ / ⚪ à voir / ⛔ anomalie), rubriques sans objet regroupées en bas, points PLT/PE/GPL mis « sans objet » automatiquement quand on est en cuivre / gaz naturel.
+- Responsable gaz PG (par défaut MENDES MONTEIRO Christophe) imprimé sur la Fiche Visa Qualité et la fiche CC2.
+- Fin de chantier : alerte rouge sous une mesure hors norme (CO ambiant > 10 ppm, CO fumées > 150 ppm, CO2 hors 8-10,5 %, pression 0,8-2,5 bar, gaz G20 17-25 mbar, fumées > 90 °C et rendement < 90 % en condensation, tension 207-253 V — seuils indicatifs) ; avant « Terminer », liste de ce qui n'est pas fait avec bouton « aller » qui amène dessus ; si on crée quand même, c'est noté en rouge sur la page de garde du dossier bureau.
+- Version 7 : fichiers numérotés dans l'ordre du chantier pour Extrabat : 1 - NOM Prénom - Previsite / 2 - Devis remplacement chaudiere / 3 - Fiche preparation INTERNE / 4 - PV de reception / 5 - Autocontrole Visa Qualite PG / 6 - Fin de chantier BUREAU / 7 - Dossier de controle.
+- Fiche Visa Qualité : 16 points importants à cocher un par un (1.1, 1.2, 1.5, 1.11, 1.20, 2.2, 2.3, 2.6, 4.1, 4.2, 4.4, 15.1 à 15.5) — non cochés par « Tout valider » et obligatoires pour terminer ; 6.1 (étanchéité) rempli par la case « contrôlée avec l'appareil de mesure » ; 22.1 rempli par la mesure de CO ambiant (≤ 10 ppm OK, sinon anomalie). Fin de chantier : pose murale / au sol et ballon UPEC (contrôles groupe de sécurité, réducteur, purge ballon, sonde ; chaudière au sol de niveau).
+- Ordinateur : après « Terminer » / « Enregistrer », un panneau liste tous les PDF créés avec un lien par fichier (si le navigateur bloque les téléchargements multiples).
+
+- 18/10 16:50 : PV de réception, points 1 et 3 : le jour de la pose, on remet seulement la carte de garantie (et la notice) ; le CC2 Dekra, la facture, la copie du PV et le rapport de mise en service sont envoyés ensuite par le bureau. Le contrôle « Notice » devient « Carte de garantie (et notice) remise au client ».
+
+- 18/10 17:05 : FIN DE CHANTIER SANS DOUBLONS. 4 PDF : 4 PV de reception (1 page : PV PROFEEL + 3 points de réception + réserves + mention 30 mA + signatures), 5 Fiche de mise en service (1 page), 6 Autocontrole Visa Qualite PG (officiel), 7 Fin de chantier BUREAU (à faire, fiche CC2 Dekra, contrôles, photos visite + pose, PV de levée des réserves si besoin). Le « Dossier de contrôle » est supprimé : en cas de contrôle PG, imprimer 6 + 4 + 5 + CC2 Dekra. Le bureau envoie au client : facture + 4 + 5.
+
+- 18/10 17:05 bis : le PV et la fiche de mise en service sont dans UN SEUL PDF pour le client (2 pages) : « 4 - NOM - PV de reception et mise en service ». Les fichiers deviennent : 4 client, 5 Autocontrole Visa Qualite PG, 6 Fin de chantier BUREAU.
+
+- 18/10 17:10 : Visa 6.1 (étanchéité) et 22.1 (CO ambiant) ne sont plus bloqués : on peut choisir OK / anomalie / sans objet directement dans la rubrique, et noter l’appareil de mesure juste en dessous du 6.1 (relié à la case du haut).
+
+- 18/10 17:15 : liste « à faire » du dossier BUREAU : photos AVANT = fiche 3, photos APRÈS = dossier 6. Fichiers de fin de chantier nommés « NOM Prénom » aussi quand on ouvre par le bouton orange. Marque de la chaudière plus en double (« Frisquet Frisquet »).
+
+- 18/10 17:40 : BUREAU, cadre « 📋 Remplir depuis Extrabat » : sur la Fiche contact Extrabat du client, Ctrl+A puis Ctrl+C, puis Ctrl+V dans le cadre. Remplit nom (ou société), prénom, téléphone, e-mail, adresse du chantier, CP, ville, code porte / indications, contact sur place (si société), étage s’il est écrit, et adresse de facturation si elle est différente.
+
+- VERSION 8 (18/10 17:35) : regroupe tout ce qui précède depuis la V7 : PV + mise en service en un seul PDF client, plus de doublons, liens de téléchargement sur ordinateur, Visa 6.1 débloqué, cadre « Remplir depuis Extrabat » au bureau.
+
+- 18/10 17:45 : Électricité, travaux réalisés par DECIF : nouveau choix « Protection différentielle 30 mA à poser » (Type A / Type AC / Aucune), repris dans la fiche de préparation interne (rubrique Électricité — besoins travaux) pour faire le devis électricité.
+
+- VERSION 9 (18/10 18:40) : « Remplir depuis Extrabat » : quand le client est enregistré dans le champ « Société » (nom et prénom vides dans Extrabat), le nom et le prénom sont séparés (NOM en majuscules = nom ; sinon 1er mot = nom), civilité retirée (M., Mme, M. et Mme). Les vraies sociétés (SCI, SARL, SAS, CONSULTING, syndic…) restent entières dans « Nom ».
+
+- 18/10 18:50 (V9) : à l’envoi des PDF, l’objet du mail (« PRE-VISITE - NOM Prénom - adresse » / « FIN DE CHANTIER - NOM Prénom - … ») est copié automatiquement et affiché en haut de l’écran : si Gmail ne le remplit pas, appui long dans « Objet » puis Coller.
+
+- 18/10 18:50 (V9) : responsable gaz (appellation PG) = MELAOUI Djilali (remplace MENDES MONTEIRO Christophe, parti) sur la fiche CC2 Dekra et l’autocontrôle Visa Qualité ; corrigé aussi sur les téléphones qui avaient gardé l’ancien nom.
+
+- VERSION 10 (18/10 19:25) : « Remplir depuis Extrabat » : e-mail et téléphone repris même quand Extrabat les met sur la ligne sous « Email : » / « Tel occupant A : » ; sinon le premier e-mail / téléphone trouvé dans la fiche.
+
+- (V10) Copie Extrabat : adresse de facturation précédée de « PAYEUR: nom » reconnue (payeur + gestionnaire mis dans « Nom pour la facturation ») ; « 9E ARRONDISSEMENT » retiré de la ville ; le téléphone / e-mail du gestionnaire de facturation n’est plus pris pour celui du client ; plus de nom pris dans un contact par erreur.
+
+- (V10) Bouton « 💸 Remise exceptionnelle » (au-dessus de « Voir le devis détaillé ») : le technicien saisit un montant TTC ; l’appli le limite au maximum autorisé = marge au-delà de 10 % sur les articles dont on connaît le prix d’achat Cedeo (relevé le 18/10/2026) + main d’œuvre au-delà de 1 000 € HT (2 techniciens × 500 €). Ligne « Remise exceptionnelle » (code REMISE-EXC) sur le devis client ; montant et maximum rappelés dans la fiche de préparation interne. Fumisterie, plomberie, cordiste, désembouage : non remisables.
+
+- (V10) Prix alignés sur le catalogue Cedeo (18/10/2026) : Frisquet Prestige 18-25 4 693,20 € TTC, Hydromotrix 25-32 5 355,60 € TTC, UPEC 120 L 2 274,46 € TTC, UPEC 80 L 1 893,17 € TTC. Forfait main d’œuvre basse température : 948 € TTC (790 € HT) ; remise main d’œuvre BT possible jusqu’à 750 € HT (40 € HT max).
+
+- (V10) Fiche de préparation interne : tableau « Marge par poste » (vente HT, achat Cedeo / coût main d’œuvre HT, marge HT et %), total, et marge après remise exceptionnelle. Postes sans prix d’achat connu signalés.
+
+- (V10) Prix d’achat Cedeo ajoutés pour la fumisterie (65 articles : alu TEN Ø111 à 153, Sékurit 60/100 et 80/125, terminaux, neutraliseurs, Frisquet) → remise et marge calculées aussi sur la fumisterie. Cordiste et désembouage : « non remisable » (choix offert ou pas dans le questionnaire). Restent sans prix d’achat : plomberie (cuivre, PVC, raccords gaz), groupe de sécurité, réducteur, siphon, Sanicondens Eco, rallonge Frisquet 0,5 m.
+
+- 19/10 16 h (V10 rectifiée) : l’aide devient « Contribution financière GRDF (400 € HT) » : uniquement en APPARTEMENT (immeuble), chaudière à condensation, Paris (75), offre jusqu’au 30/11/2026 inclus ; case bloquée en maison individuelle et automatiquement à partir du 01/12/2026. Ligne du devis et mention légale obligatoire sur la facture : « Contribution financière GRDF – adaptation du conduit de fumée individuel -> 400 € HT » (rappelée en rouge dans la fiche interne). Code Extrabat inchangé : AIDE-EDF-400.
+- 19/10 16 h 05 : devis avec contribution GRDF : « Devis à signer au plus tard le 30/11/2026 » (visite/devis jusqu’au 30/10). La facture Extrabat reprend le libellé de la ligne du devis.
+- 19/10 16 h 08 (correction) : offre GRDF valable jusqu’au 30/11/2026 inclus (devis et signature) ; blocage à partir du 01/12/2026.
+
+- VERSION 11 (19/10 17 h 45) : ENVOI DES PDF CORRIGÉ. Avant, sur téléphone, si la création des PDF prenait du temps, le partage échouait en silence et l’appli lançait des téléchargements un par un : le 1er PDF (2 - Devis ou 4 - PV) était perdu et d’autres arrivaient en double. Maintenant, après la création, un cadre vert « 📄 N PDF prêts » liste les PDF avec un gros bouton « 📤 ENVOYER LES N PDF (Mail) » : un nouveau toucher ouvre le partage avec TOUS les PDF en une fois. Sur ordinateur : un lien par PDF, plus aucun téléchargement automatique (donc ni manquant ni doublon).
+
+- VERSION 12 (19/10 22 h) :
+  • CHAUFFE-EAU GAZ : dans « Type d’appareil à prévoir », choix « Chauffe-eau gaz (Ondéa) » (ELM Leblanc). 5 modèles gaz naturel aux prix catalogue Cedeo : Hydropower LC 11-4 (cheminée, Ø111 à vérifier) et LC 14-4 (cheminée Ø125), LC 10-4 VMC, Hydrosmart LC 12-5 et LC 15-5 (ventouse 60/100, prise 230 V). Les étapes logement, déperditions, régulation, désembouage, le dosseret, le ballon et la contribution GRDF disparaissent. Sortie des fumées réglée selon le modèle. Forfait MO-CE 340 € HT (408 € TTC), 1 technicien. Devis « Remplacement de votre chauffe-eau gaz », fichier « 2 - … - Devis remplacement chauffe-eau ». Fin de chantier : contrôles propres au chauffe-eau, PV « Remplacement chauffe-eau gaz », CC2 appareil CHAUFFE-EAU, type B / B VMC / C selon le modèle.
+  • REMISE EXCEPTIONNELLE : seulement sur l’appareil principal (chaudière, ballon UPEC, chauffe-eau) = le plus grand de « garder 20 % de marge » ou « 5 % du prix », et sur la main d’œuvre jusqu’au plancher (1 000 € HT condensation, 750 € HT basse température, 290 € HT chauffe-eau). Plus aucune remise sur dosserets, fumisterie, régulation, plomberie et autres articles.
+  • À compléter : colliers de fixation alu, kit ventouse spécifique Ondéa Hydrosmart, raccords eau/gaz (prix Cedeo à relever).
+
+- VERSION 13 (21/10/2026) :
+  • TYPE D’INTERVENTION : au bureau, nouveau choix « Type d’intervention » (Chaudière / Chauffe-eau gaz) ; il part dans le lien du PDF Previsite (titre « PRÉ-VISITE CHAUFFE-EAU GAZ » ou « CHAUDIÈRE ») et il est verrouillé chez le technicien (déverrouillé par « Corriger »). Sans fiche du bureau, le technicien le choisit sur le 1er cadre. Chauffe-eau : marque ELM Leblanc et type « Chauffe-eau gaz » réglés tout seuls ; chaudière : le choix chauffe-eau disparaît. « Déplacement de radiateurs » et « Ballon électrique » affichés grisés (bientôt).
+  • SORTIE « VMC GAZ (IMMEUBLE) » : proposée seule pour l’Acléis VMC et l’Ondéa LC 10 VMC. Matériel aluminium uniquement : gaine alu « Spécial Gaz » Ø125/131 avec raccord (TEN 015125) ou coude + tube alu rigide, collier alu, manchette M125×F131 (TEN 014125) si besoin ; LC 10 VMC (buse Ø111) : rigide Ø111 + réduction 125/111. Rappel obligatoire du câble DSC (sécurité VMC 24 V) avec case « câble DSC présent ». Fin de chantier : raccordement B VMC automatique (CC2).
+  • CHEMINÉE : colliers de suspension alu (1 par mètre, TEN 0001xx) et rosace alu (TEN 790xxx) ajoutés tout seuls au bon diamètre.
+  • CHAUFFE-EAU : diamètres confirmés par la notice ELM (LC 11 → Ø111, buse 112,5 ; LC 14 → Ø125, buse 126). Hydrosmart ventouse : kit ventouse universel chauffe-bains 60/100 (Saunier Duval 0020221352, compatibilité à vérifier) et contrôle de la longueur maxi (12 m LC 12, 9 m LC 15). Kits de remplacement Ondéa ajoutés selon l’ancien appareil (Chaffoteaux/Bayard 10 : 7716780100 ; Saunier Duval 27 : 7716780099) et kits mélangeurs en option (LC10/11 : 7709003525, LC13/14 : 7709003526).
+  • Prix : catalogue Cedeo TTC ; aucun de ces articles n’est remisable. Codes Extrabat nouveaux (à créer) : ALU-COL-111/125/139/153, ALU-ROS-111/125/139/153, VMC-GAINE-125, VMC-MANCH-125, CE-VENT-60, CE-KIT-BAY10, CE-KIT-SD27, CE-MEL-11, CE-MEL-14. Prix d’achat DECIF relevés pour tous ces articles (tableau des marges de la fiche interne).
+  • Fin de chantier chauffe-eau à ventouse : 2 contrôles en plus (longueur de conduit réglée dans l’appareil, ventouse serrée). Accessoires ELM d’origine AZ421 / AZ414 « sans prix » chez Cedeo : prix à demander à l’agence ; en attendant, kit universel Saunier Duval (compatibilité non garantie par ELM).
+  • Mégalis Condens GVA C 21-5MN retirée de la liste (ancien modèle, sans référence chez Cedeo) : la Mégalis iCONDENS 25 kW reste proposée.
+
+- VERSION 14 (21/10/2026 soir) — la V13 du matin est en ligne ; la V14 ajoute :
+  • RÉFÉRENCES SUR LE DEVIS (21/10 après-midi) : chaque article du devis client affiche sa référence fabricant (ex. « Réf. fabricant : ELM Leblanc 7716704750 ») ; la ligne est cliquable (recherche internet de la référence). Si le lien ne marche pas, le client peut taper la référence sur internet.
+  • Catalogue vérifié article par article sur cedeo.fr (21/10/2026) : chaudières, chauffe-bains, dosserets, régulations, fumisterie et accessoires existent tous, avec la même référence et le même prix public. Références ajoutées : Oxylis/Oxylia/Egalis/Acléis (ELM 77167…), Frisquet Hydromotrix 18-25 A4AB25020, 25-32 A4AB32050, Prestige A4AL25050, UPEC 80 F3AA41065, UPEC 120 F3AA41066, accessoires Frisquet F3AA40832/40892/40828/40829, Sanicondens SFA SK6ECO, adaptateur RF 7716780588.
+  • Prix alignés sur le prix public Cedeo TTC du même article : kit ballon UPEC (groupe de sécurité inox Watts 2252570 41,08 ; réducteur Altech 45,29 ; siphon Watts 2292315 4,15), terminal Frisquet 108,00, rallonges Frisquet 147,60 / 94,80, Sanicondens Eco 168,41 ; plomberie interne : cuivre 2 m 32,57 / 37,56 / 42,50, raccord 18x3/4 VSH 32,86.
+  • UN SEUL APPUI POUR TOUS LES PDF (21/10 18 h) : « Enregistrer le dossier » (2 PDF) et « Fin de chantier » (3 PDF). Téléphone : le partage s’ouvre tout de suite avec tous les PDF (si le téléphone refuse parce que la création a été trop longue, le gros bouton « Envoyer » reste en secours). Ordinateur : tous les PDF sont enregistrés d’un coup dans Téléchargements ; la 1re fois, Chrome demande « télécharger plusieurs fichiers » : cliquer « Autoriser » (une seule fois).
+  • DEVIS : colonne « TVA 20 % » avec le montant de TVA de chaque ligne (Qté, PU HT, Total HT, TVA 20 %, Total TTC).
+
+- VERSION 15 (22/10/2026) :
+  • Devis : le nom du client apparaît dans le cadre « Adresse d’intervention » (M./Mme NOM Prénom), même quand la facture va à un syndic ou un payeur.
+  • Facturation copiée d’Extrabat : « PAYEUR » et le tiret en trop sont retirés du nom (ex. « CITYA KST »).
+  • Hauteur sous plafond : si le technicien tape des mètres (2,7) au lieu de centimètres, l’appli corrige en 270 cm (le calcul de puissance était faux) ; affichage arrondi sur le devis ; « m² » s’affiche « m2 » dans le PDF.
+  • Fumisterie ELM iCONDENS (Mégalis, Oxylis, Oxylia, Egalis) : façade 60/100 → adaptateur concentrique avec prise de mesure FC-CA60 (ELM 7738112636, 34,42 € TTC, code ELM-FCCA60 à créer) ajouté tout seul ; façade 80/125 → adaptateur FC-CA80 (7738112714) ajouté tout seul, comme en toiture.
+  • Par précaution, en façade 60/100 sur ELM iCONDENS : 1 coude 87° 60/100 de départ ajouté avec le FC-CA60 (à retirer de la facture s’il n’est pas posé ; il ne compte pas dans la longueur).
+
+- VERSION 16 (23/10/2026) :
+  • Codes alignés avec Extrabat (les codes de l’appli font référence) : la ligne « Matériel de plomberie » du devis porte le code MAT-PLOMB.
+  • Basse température : 2 modèles cheminée ELM — Acléis Bas NOx NGLM24-7XN 24 kW (ELM-ACL24, réf. 7716705075, comme dans Extrabat) et Acléa Bas NOx cheminée 24 kW (ELM-ACLEA24, réf. 7716705092, celle vendue par Cedeo, à créer dans Extrabat).
+  • Liste des modèles : le message « choisir un autre type » ne propose plus les chauffe-eau quand on fait une chaudière.
+  • FORFAIT POSE MODIFIABLE par le technicien (étape « Forfait main d’œuvre ») : case « Prix du forfait pose (€ HT) ». Vide = prix normal (1 049,53 € HT condensation, 790 € HT basse température, 340 € HT chauffe-eau). On peut baisser jusqu’au plancher : 1 000 € HT condensation, 750 € HT basse température, 290 € HT chauffe-eau (en dessous, l’appli remet le plancher). Le devis prend le nouveau prix ; la fiche interne l’indique en rouge. La remise exceptionnelle tient compte du nouveau prix (plus de remise main d’œuvre si on est déjà au plancher).
+  • Coude 45° ELM 60/100 : l’ancien AZB911 (réf. 7719002781, vendu par 2) est remplacé chez Cedeo par le FC-CE60-45 (réf. 7738112501, à l’unité, 41,06 € TTC) → code ELM-FCCE60-45 ; l’appli compte 1 coude par coude 45°.
+  • Thermostat pour Acléis (marche/arrêt) : les TRL 7.26 et TRL 7.26 RF (introuvables chez Cedeo) sont remplacés par le TRL 1.26, programmation journalière filaire 2 fils, piles (ELM 7716780148, réf. Cedeo 1005240, 172,28 € TTC, code ELM-TRL126).
+  • PDF Previsite : sous le bouton vert, encadré « Le bouton vert ne réagit pas ? » (ouvrir le PDF avec Drive ou Acrobat) + le lien écrit en entier, copiable et cliquable (pour les visionneuses PDF qui ne gèrent pas les boutons, cas du téléphone de Djilali).
+  • Titre de l’appli : « DECIF — Pré-visite » puis le type choisi (« · Chaudière », « · Chauffe-eau gaz »). Choix « Chauffe-eau électrique (bientôt) » à la place de « Ballon électrique ».
+
+- VERSION 17 (25/10/2026) : CHAUFFE-EAU ÉLECTRIQUE
+  • Nouveau type d’intervention « 🔌 Chauffe-eau électrique » (bureau et technicien). Le questionnaire n’affiche que : coordonnées, photos, et une carte « Chauffe-eau électrique ».
+  • La carte : ancien ballon (marque, capacité, format, pose, âge, photos), nombre de personnes (conseil de capacité, environ 50 L par personne), nouveau ballon proposé À L’IDENTIQUE (même capacité et format, marque Atlantic par défaut, Ariston ou Altech), pression d’eau (> 3 bar = réducteur), évacuation, trépied, cerclage, électricité du ballon (ligne dédiée, disjoncteur 20 A, 30 mA, heures creuses), accès (étage sans ascenseur, accès difficile), déplacement (cuivre, PVC, heures), forfait de pose modifiable.
+  • 32 ballons Cedeo : Atlantic Chaufféo Plus stéatite (15 à 300 L, standard, compact, sur socle, Linéo plat), Ariston (Andris Lux, Pro Eco, ARI, Velis Pro Dry), Altech. Prix de vente = prix catalogue Cedeo HT ; prix d’achat DECIF relevés le 25/10/2026.
+  • Forfaits de pose HT (dépose, pose à l’identique, enlèvement, déchetterie) : 15 L 190 (mini 160) · 30 L 290 (250) · 50 L 390 (340) · 75-100 L et plats 459 (400) · 150 L 499 (440) · 200 L 549 (480) · 250-300 L 690 (600, 2 techniciens).
+  • Ajouts automatiques : groupe de sécurité inox + siphon (case « offerts » : restent sur le devis à 0 €), réducteur si > 3 bar, trépied si l’ancien était sur trépied, cerclage si horizontal, 79 € TTC de manutention à partir du 1er étage sans ascenseur, 120 € HT accès difficile.
+  • TVA 10 % sur tout le devis chauffe-eau électrique (main d’œuvre et fournitures). Chaudières et chauffe-eau gaz : 20 % comme avant.
+  • Fin de chantier chauffe-eau électrique : pas de Visa Qualité PG ni de fiche Dekra ; contrôles adaptés (raccords diélectriques eau froide ET eau chaude obligatoires, ballon rempli avant mise sous tension…), 2 PDF.
+  • Numéros d’étapes recalculés selon le type d’intervention.
+  • Raccords diélectriques : livrés avec les ballons, donc pas sur le devis ; seulement contrôlés à la fin de chantier (posés sur l’eau froide et l’eau chaude).
+  • Chauffe-eau électrique : l’étape « Photos » demande les photos du ballon (ancien ballon et plaque, raccordements, tableau, accès) au lieu de la chaudière ; « Chaudière à monter par escalier » devient « Chauffe-eau à monter / descendre par l’escalier ». Correction : un ancien brouillon ne peut plus mettre « false » dans un champ texte (ex. Codes et accès).
+  • Devis (tous types) : nom écrit pareil partout (« M./Mme NOM Prénom ») ; la référence n’est plus écrite deux fois (désignation + « Réf. fabricant ») ; chauffe-eau gaz : rubrique « CHAUFFE-EAU GAZ » au lieu de « CHAUDIÈRE / DOSSERET » et étape « Le chauffe-eau gaz ».
+  • Devis client : sous chaque ligne, la référence fabricant (cliquable) ET le code article Extrabat (« Code article : ATL-CEE-150 »), y compris main d’œuvre et suppléments. Même chose dans l’aperçu du devis de l’appli.
+  • Chauffe-eau gaz : photos « Ancien chauffe-eau gaz » et « Aération du local » (plus de photo « chaudière ») ; libellés « Chauffe-eau gaz » / « Autre demande liée au chauffe-eau » ; la question « Appartement sur plusieurs niveaux ? » (qui sert seulement au calcul de puissance d’une chaudière) n’est plus posée pour les chauffe-eau gaz et électriques.
+  • Chauffe-eau gaz raccordé à une cheminée ou à une VMC gaz (type B) : contrôle OBLIGATOIRE de la ventilation du local (entrée d’air basse, sortie haute ou bouche VMC, hotte), comme pour l’Acléis — arrêté du 2 août 1977, NF DTU 61.1. Si elle n’est pas conforme : rubrique « VENTILATION — OBLIGATOIRE » sur le devis et dans le compte rendu. Ventouse (type C, appareil étanche) : rien à contrôler.
+  • Fumées : explication « 📏 Comment mesurer » sous la longueur de raccordement (de la sortie de l’appareil jusqu’à l’entrée dans la cheminée, en suivant le tuyau, sans les coudes, arrondi au 0,5 m au-dessus ; compter les coudes à part ; toujours en montant) et sous la hauteur jusqu’au toit.
+  • MÉTHODE DE TRAVAIL : dans chaque étape, un encadré « 📏 Comment faire (quoi regarder, comment mesurer) » à ouvrir d’un doigt. Il change selon le service (chaudière, chauffe-eau gaz, chauffe-eau électrique) : où lire la plaque, comment mesurer la surface, la hauteur, les longueurs de fumées, la pression d’eau, quoi regarder au tableau électrique, quelles photos prendre, etc.
+  • Corrigé : prix affichés du kit ballon UPEC (groupe de sécurité 41,08 €, réducteur 45,29 €, siphon 4,15 € TTC).
+  • FICHE PRODUIT dans le devis : « Enregistrer le dossier » crée toujours 2 PDF, comme pour la chaudière : 2 Devis (devis + fiche produit avec prix public + conditions de vente + compte rendu de visite) et 3 Fiche de préparation. (Avant : 1 Prévisite au bureau ; après : 4 PV et 6 dossier de fin de chantier avec photos.) La fiche produit ne concerne QUE l’appareil proposé (chaudière + ballon UPEC s’il est prévu, chauffe-eau gaz ou ballon électrique) : caractéristiques, référence fabricant, code article, prix public catalogue (HT et TTC avec le bon taux de TVA) et un lien vers la notice complète du fabricant. Le bureau l’envoie au client avec le devis.
+  • ÉQUIPE ET DURÉE : le technicien indique le nombre de poseurs (1, 2 ou 3) et le temps estimé (2 heures à plus de 2 jours), avec le pourquoi si c’est inhabituel. Valeurs proposées d’office : chaudière 2 poseurs / 1 jour ; chauffe-eau gaz 1 / demi-journée ; chauffe-eau électrique 1 / demi-journée (2 poseurs pour 250-300 L). Affiché en gros sur la fiche de préparation (planning du bureau).
+  • Travaux complémentaires : forfait journée 550 € HT (au lieu de 500).
+  • NOUVEAU SERVICE : « ♨️ Déplacement de radiateurs » (bureau et technicien). Tuyaux en apparent uniquement, multicouche 16 ou cuivre à sertir 16. Jusqu’à 4 radiateurs par visite : déplacer l’existant, déplacer + neuf, remplacer par un neuf, ou ajouter un neuf (Altech 1er prix ou Finimetal Reggane, type 22 hauteur 600 ; l’appli conseille la longueur selon la surface et la hauteur de la pièce).
+  • Main d’œuvre en 4 forfaits à cocher : 4 h 1 poseur 290 € HT · 7 h 1 poseur 550 € HT · 4 h 2 poseurs 580 € HT · 7 h 2 poseurs 1 100 € HT. L’appli estime le temps (interne) et coche le forfait conseillé. Sur le devis : « Forfait main d’œuvre y compris déplacement pour : » + ce qui est posé, sans aucune heure. Matériel de plomberie calculé (minimum 79 € TTC). TVA 10 %.
+  • Chauffage collectif : accord du syndic, gestionnaire du chauffage, monotube / bitube ; rubrique « CHAUFFAGE COLLECTIF — À PRÉVOIR » sur le devis (intervention du gestionnaire facturée par lui).
+  • Fin de chantier radiateurs : contrôles adaptés, 2 PDF (pas de Visa PG ni de Dekra).
+  • MAIN D’ŒUVRE SANS HEURES SUR LES DEVIS (tous les services) : les travaux complémentaires et le déplacement du chauffe-eau électrique se choisissent en forfaits — 4 h 1 poseur 290 € HT · 7 h 1 poseur 550 € HT · 4 h 2 poseurs 580 € HT · 7 h 2 poseurs 1 100 € HT (codes MO-4H-1P, MO-7H-1P, MO-4H-2P, MO-7H-2P, les mêmes que pour les radiateurs). Sur le devis : « Forfait main d’œuvre y compris déplacement pour : » + le travail, sans heure.
+  • Textes revus selon le service : chauffe-eau gaz (« Le chauffe-eau en bref », lien notice, raccordement cheminée, électricité, entretien), fin de chantier (type d’intervention, photos demandées, contrôles ; radiateurs : pas de 30 mA ni de tension), titres des photos dans les PDF.
+  • FIN DE CHANTIER SIMPLIFIÉE (chauffe-bain gaz, chauffe-eau électrique, radiateurs — la chaudière ne change pas) : 1. le chantier ; 2. contrôles = une case « Tout a été contrôlé et fonctionne » (+ pour le chauffe-bain gaz, 3 contrôles obligatoires : étanchéité gaz, CO ambiant mesuré, évacuation des fumées OK) ; 3. photos de ce qui a été fait ; 4. n° de série et n° PCE (chauffe-bain : certificat CC2 Dekra obligatoire) ; 5. avec ou sans réserves + signatures. La fiche Visa Qualité PG du chauffe-bain est remplie toute seule (rubriques sans objet + validées) et reste créée en PDF pour l’audit PG.
+
+- VERSION 28 (19/11/2026) :
+  • AIDE « i » en mode Bureau : un petit rond « i » sur chaque bouton important (que demande le client, coller la fiche, copier le lien SMS / mail, remplir avec le client, importer la demande, créer le PDF, essayer, copier le lien, préparer un autre client) et sur les cases du bureau (devis estimatif, variante, remise, reprendre un dossier, nouveau client). Un clic ouvre l'explication en bas de l'écran, « Compris » la ferme.
+  • CHAUFFE-EAU ÉLECTRIQUE — le client envoie ses photos : en mode Bureau, choix « Chauffe-eau électrique » → cadre vert « Copier le lien pour mail / SMS ». Le client ouvre le lien, vérifie ses coordonnées, répond s'il le sait (contenance 50 à 300 L, forme, hauteur, nombre de personnes, pièce, remarque — rien d'obligatoire) et ajoute ses photos (ballon, plaque, groupe de sécurité, emplacement, tableau électrique). Il renvoie « 1 - NOM Prénom - Demande chauffe-eau electrique - date.pdf » : le bureau fait un devis estimatif. Pas de fiche Extrabat avant le devis signé.
+  • Dossiers Extrabat (aide « i ») : DOSSIER CHAUDIERE = chaudières et chauffe-bains ; DOSSIER CHANTIER = chauffe-eau électrique, radiateurs et le reste ; CONTRATS = entretien.
+
+- VERSION 27 (19/11/2026) :
+  • Devis : l'option (thermostat / régulation) est dans un cadre orange « EN OPTION — NON COMPRIS DANS LE PRIX DU DEVIS », prix précédés de « + », case « Je souhaite ajouter cette option » ; sous le net à payer : « Avec l'option : … TTC ».
+  • Nouvelle case (partie 8, Cordiste) « Copropriété : autorisation écrite du syndic obligatoire » — cochée d'office si cordiste = oui. Imprime le cadre « CONDITION — AUTORISATION DU SYNDIC OBLIGATOIRE » sous le bon pour accord, et sur la fiche interne « ATTENDRE L'AUTORISATION ÉCRITE DU SYNDIC avant de commander ».
+  • Nom du client écrit tout seul en MAJUSCULES et prénom avec une majuscule (« beguigne sarah » → « BEGUIGNE » / « Sarah », « jean-pierre » → « Jean-Pierre »), en quittant la case — pré-visite, bureau et entretien.
+  • Bouton « OUVRIR LE DOSSIER ENTRETIEN » des demandes client : le lien est maintenant en « ?ent=… » (avant « #ent=… », que l'aperçu PDF de Gmail coupait : l'appli s'ouvrait vide).
+  • Devis d'entretien : le ramonage non choisi sort dans un cadre orange « EN OPTION — NON COMPRIS DANS LE PRIX » (« ne sera fait que si vous le demandez », prix en +, « revenez au questionnaire et touchez le bouton + Ajouter le ramonage »). Plus de ramonage ajouté le jour de la visite (pas le temps prévu) : textes du devis et des conditions corrigés.
+  • 2e DEVIS POUR LE MÊME CLIENT : case « 2e devis pour ce même client ? Nom de la variante » (sous « Devis estimatif »). Ex. « passage toiture » : nouveau n° de devis, ligne « Variante : … » sous le titre, et les PDF s'appellent « 2B - NOM Prénom - Devis … - passage toiture - date.pdf » et « 3B - … » (les 2 et 3 du 1er devis restent intacts) (plus de « le fichier existe déjà » sur le téléphone, plus besoin de mettre un faux nom).
+  • DEVIS ESTIMATIF : sous la case « Devis estimatif », une case de texte libre « Conditions de l’estimatif » (ex. contre-visite payante 160 € TTC déductible, découpe du faux plafond, ramonage 69 € non déductible…). Remplie : ce texte est imprimé en orange en tête du devis, sous le n°, à la place de « pré-visite gratuite », et la date de visite reste affichée. Vide : texte habituel (photos, pré-visite gratuite).
+  • « 1re visite d’entretien offerte » IMPOSÉE sur tous les devis chaudière et chauffe-eau gaz : toujours cochée, non modifiable (le technicien ne peut plus l'oublier). Puis tarif du contrat (ex. 170 € TTC/an en condensation).
+  • Libellé main d'œuvre corrigé : « dépose et enlèvement de votre ancienne chaudière gaz non condensation, remplacée par une chaudière à très haute performance énergétique ».
+
+- VERSION 26 (16/11/2026) : remplace la V25 (jamais mise en ligne) et contient tout ce qui suit.
+   • Devis estimatif (case « 📷 Devis estimatif » au bureau) : PAS de signature ni de règlement. Le bloc « Bon pour accord »
+     est remplacé par un cadre « Devis estimatif — pas de signature ni de règlement à ce stade : demandez votre pré-visite
+     gratuite » ; plus d’acompte ni d’IBAN ; « TOTAL ESTIMÉ TTC ». Le devis définitif est fait après la pré-visite (avec
+     l’appli, comme d’habitude) : c’est lui que le client signe, avec l’acompte.
+   • Fin de chantier : le n° PCE du compteur gaz est RETIRÉ (le certificat CC2 Dekra modèle 2 ne l’exige pas, et il n’est
+     pas sur le compteur). La fiche Dekra du bureau indique « Non requis (laisser la case vide) ».
+   • PRÉ-VISITE : le devis ne s’enregistre plus tant que ces points ne sont pas faits (liste rouge cliquable au-dessus du
+     bouton « Enregistrer ») :
+       - nom et prénom séparés et propres (pas « locataire », pas le nom dans le prénom) ;
+       - adresse = n° et rue seulement ; code postal (5 chiffres) et ville dans leurs cases ;
+       - téléphone (10 chiffres) et e-mail (ou case « Le client n’a pas d’e-mail ») ;
+       - nouveau choix « Le client est… » : propriétaire occupant, locataire, ou agence/syndic/bailleur qui paie (alors nom
+         et contact du payeur obligatoires ; la facturation n’est plus « au nom du chantier ») ;
+       - chaudière / chauffe-eau gaz : photo de l’appareil + photo du raccordement des fumées (sauf devis estimatif),
+         sortie des fumées choisie, et diamètre de la cheminée existante si cheminée ; chauffe-eau électrique : photo ;
+       - pas de ligne ajoutée à la main qui reprend un article déjà dans la liste (changer la quantité à la place) ;
+       - pas de thermostat dans les lignes de plomberie (le choisir dans « 7. Régulation », sinon appeler le bureau).
+   • Fin de chantier : sur le PV, le « représentant de DECIF » est le technicien choisi dans la liste (plus de saisie à la
+     main, fini « Djilali.meloui ») ; la case « Tirage » disparaît pour une ventouse (type C) et n’est plus imprimée.
+   • Fin de chantier, signature du client : nouvelle case « Client absent : le client signera le PV plus tard ». Le PV sort
+     avec une case « Le maître d’ouvrage (client) : date et signature » vide, et la fiche bureau indique « À FAIRE SIGNER par
+     le client : lui envoyer le fichier 4 ». Si l’agence signe : case « donneur d’ordre » (comme avant). Sinon, la signature
+     du client doit être une vraie signature : un point ou un petit trait est refusé.
+  Contenu prévu en V25 (repris dans la V26) :
+   • Page client d’entretien : nouvelle « Dernière étape : envoyez-nous le mail » après la signature. Le client voit clairement
+     que sa demande n’est pas encore partie, avec 4 étapes (bouton bleu → messagerie → « À » : contact@decif.fr, avec bouton
+     Copier → Envoyer). Le devis est joint automatiquement (menu de partage, Android et iPhone). Si rien ne s’ouvre :
+     « Enregistrer mon devis (PDF) » puis « Écrire à contact@decif.fr » (joindre le fichier), ou appeler le 01 46 49 36 56.
+     (Le code d’envoi direct par script Google reste présent mais inactif : ENT_SEND_URL vide.)
+   • Entretien : le lien envoyé au client transmet aussi la marque et le modèle de l’appareil s’ils sont connus au bureau.
+   • Pré-visite : les photos de la visite suivent le dossier même quand le bureau corrige le nom du client (avant, elles
+     disparaissaient au rechargement de la page).
+   • Tous les PDF et messages : contact@decif.fr à la place de travaux@decif.fr.
+   • Bureau : case « 📷 Devis estimatif (fait sur photos, sans visite) ». Le devis porte « ESTIMATIF », la mention
+     « établi d’après vos photos » et l’obligation d’une pré-visite gratuite et sans engagement avant toute commande.
+     Bouton « 📋 Copier le mail du devis estimatif » : texte prêt à coller pour le client (montant, remise, garanties,
+     pré-visite obligatoire) ; joindre le devis PDF.
+   • Devis de remplacement d’un appareil au gaz (chaudière ou chauffe-eau gaz) : TVA à 20 % (énergie fossile, depuis le
+     01/03/2025), avec la mention « TVA 20 % : appareil fonctionnant au gaz, énergie fossile (CGI art. 279-0 bis) ».
+     Chauffe-eau électrique et radiateurs : 10 % (logement de plus de 2 ans).
+
+- VERSION 24 (14/11/2026) : tout le contenu de la V23, plus :
+  • Page client d’entretien : plus aucune consigne interne (mode d’emploi du bureau) ; textes écrits pour le client.
+  • Entretien : le ramonage choisi avec le devis est compris dans le total et réglé avec la visite, une fois la date convenue
+    (facture : ENTRETIEN_BT + RAMONAGE_69). Il peut aussi être ajouté le jour de la visite, et il est alors réglé sur place.
+  • Entretien : le client ne choisit plus de règlement. Il signe son devis et écrit ses disponibilités dans une case
+    (texte libre). Le bureau l’appelle pour convenir de la date, puis demande le règlement (virement, lien de paiement, sur place
+    en exception). Devis et conditions générales mis à jour ; plus d’IBAN sur le devis ; disponibilités sur le devis et le dossier.
+  • Entretien, bureau et téléphone : deux boutons seulement pour envoyer le lien au client, « 📋 Copier le lien pour SMS » (message court)
+    et « 📋 Copier le lien pour mail » (message complet avec signature). On colle ensuite dans Onoff, Messages ou Gmail et on envoie.
+  • Entretien : le bouton « Contrat d’entretien » n’affiche plus le prix avec ballon UPEC (la question UPEC reste dans les options).
+  • Entretien : « chaudière basse NOx » devient « chaudière basse température (non condensation) » partout (boutons, explications,
+    devis, message envoyé au client).
+  • Entretien, codes Extrabat réduits : une seule facture « visite d’entretien » dès le règlement reçu, quel que soit l’appareil
+    et le service (visite ou contrat) : ENTRETIEN_BT (TVA 10 %) ou ENTRETIEN_COND (TVA 5,5 %), au prix du devis signé.
+    Ramonage : RAMONAGE_69. Entretien impossible : avoir + DEPLACEMENT_79. Le contrat d’un an est créé si le technicien le valide.
+  • Si la V23 en ligne ne contenait pas encore un des points de la liste V23 ci-dessous, il est dans la V24.
+
+- VERSION 23 (14/11/2026) :
+  • Devis d’entretien : les mentions légales (capital, APE, SIRET, TVA intracom, assurance MMA RC et décennale n° 124139662,
+    RGE QUALIBAT n° E146345) sont en bas de chaque page, comme sur les devis chaudière. Conditions générales : nouvelle
+    section « 10. Mentions légales » reprise des devis chaudière (médiateur, indemnité de 40 €, pièces remplacées, TVA…).
+  • Entretien, bureau : le SMS, le mail et le bouton « 📋 Copier le message avec le lien » contiennent le message complet, écrit
+    automatiquement (bonjour + nom, explication, lien, signature DECIF). Si l’appareil est déjà choisi au bureau, il est indiqué
+    dans le message et déjà sélectionné quand le client ouvre le lien.
+  • Entretien, technicien sur place : case « Le client avait réservé une visite ponctuelle et passe au contrat ».
+    La visite déjà réglée est déduite (ex. contrat 150 € − visite 138 € = 12 € à encaisser) ; encaissement par carte (SumUp),
+    chèque ou espèces ; si le virement n’est pas sûr : « appeler le bureau avant d’encaisser ». Le devis affiche « Déjà réglé » et
+    « RESTE À RÉGLER ». Ajouté aussi dans les conditions générales (Règlement).
+    Paiement par chèque : photo du chèque obligatoire (bouton « 📷 PHOTO DU CHÈQUE »), jointe au devis signé.
+  • Onglet Bureau : 5 boutons pour choisir le service (Chaudière, Chauffe-eau gaz, Chauffe-eau électrique, Radiateurs,
+    Entretien) à la place des boutons « Des travaux / Un entretien » et du menu « Type d’intervention ».
+  • Entretien : l’explication « comment savoir quel appareil » est ouverte au-dessus des boutons ; boutons simples, sans sous-texte.
+  • Entretien : le bouton « Remplir avec le client (sur ce téléphone) » s’appelle « Remplir avec le client » (téléphone ou ordinateur).
+  • Fin de chantier : PV de réception simple pour les services (chauffe-eau gaz, chauffe-eau électrique, radiateurs) :
+    « sans réserve » ou « avec réserves » et les signatures, sans « refusée » ni points de réception. Le PV chaudière ne change pas.
+  • Entretien : le ramonage n’est plus une case cochée d’avance mais un bouton « + Ajouter le ramonage — 69 € TTC ».
+    Bouton touché : le devis indique « RAMONAGE CHOISI — réglé sur place au technicien ».
+    Bouton non touché : le ramonage reste sur le devis « en option », avec une case à cocher.
+  • Entretien : la TVA et ses conditions sont écrites sur le devis : 5,5 % pour une chaudière à condensation, 10 % pour
+    les autres appareils et le ramonage. Les conditions générales et le « Bon pour accord » indiquent que le client
+    certifie que le logement est achevé depuis plus de deux ans (sinon TVA à 20 %). Prix TTC inchangés.
+  • Entretien : 3 boutons « Le logement » : plus de 2 ans (TVA réduite), logement neuf (moins de 2 ans) ou société / local
+    professionnel (TVA 20 %). En TVA 20 %, le prix HT reste le même et le TTC augmente (ex. contrat condensation
+    193,37 € TTC au lieu de 170 €). Le client doit choisir avant d’envoyer sa demande.
+  • Page client d’entretien : le choix du règlement est maintenant à la fin, après « Voir mon devis », juste avant la signature.
+  • Bureau et page client d’entretien : la ville se remplit toute seule avec le code postal (adresse et facturation).
+  • Entretien : les demandes et devis signés des clients sont envoyés à contact@decif.fr (avant : travaux@decif.fr).
+  • Bureau : le cadre « Remplir depuis Extrabat » accepte aussi le mail d’une demande reçue du site (Prénom, Nom de famille, E-mail,
+    Téléphone, Adresse, Code postal, Ville, Message) : les coordonnées se remplissent et le message va dans « Infos en plus ».
+  • Page client d’entretien : après l’envoi, la page repart de zéro. Un client avec 2 appareils reçoit 2 liens et fait 2 demandes.
+
+- VERSION 22 (13/11/2026) :
+  • Android : le bouton bleu « Ouvrir l’appli DECIF dans Chrome » (bandeau orange quand le lien
+    s’ouvre dans un autre navigateur) garde maintenant les données du chantier : la fin de chantier
+    s’ouvre dans Chrome déjà remplie (avant, elle s’ouvrait vide).
+  • Fichier d’essai local : les liens « Fin de chantier » des fiches pointent vers le site en ligne.
+  • Fin de chantier : case « Logement vide ou client absent : le PV sera signé par le donneur d’ordre » (syndic, bailleur, gestionnaire, ex. KST). Pas de signature client sur place ; le PV indique « Je soussigné(e), pour [donneur d’ordre] » et garde une case « date, signature et cachet » vide ; le dossier bureau rappelle de lui faire signer le fichier 4.
+  • Fin de chantier : les photos sont maintenant gardées dans le téléphone (avant, elles étaient perdues si la page se rechargeait, ce qui arrive sur Android en ouvrant l’appareil photo). « Nouveau chantier » les efface.
+  • Autocontrôle Visa Qualité (fiche officielle habitA+ / PG, 179 points, 23 rubriques) : bouton « Rubrique sans objet » dans chaque rubrique et « Mettre tout ce qui reste vide en sans objet ». Les 16 points importants (à vérifier un par un) et les points automatiques (6.1, 22.1) ne sont jamais cochés d’un coup.
+
+- VERSION 21 (12/11/2026) :
+  • Android : l’appli reconnaît mieux un téléphone ou une tablette Android (même en « version ordinateur » ou avec Samsung DeX), pour proposer l’envoi des PDF par mail comme sur iPhone, au lieu de les enregistrer.
+  • Sur Android, si l’appli est ouverte ailleurs que dans Chrome (Samsung Internet, lien Gmail/WhatsApp…), un bandeau orange l’indique dès l’ouverture, avec le bouton « Ouvrir l’appli DECIF dans Chrome » et la marche à suivre pour installer la bonne icône.
+  • Fin de chantier : si la « date de fin des travaux » est vieille de plus de 3 jours (date restée d’un ancien dossier), l’appli demande de vérifier avant de faire les PDF.
+  • Photos encore plus nettes (2048 pixels, meilleure qualité) ; dans les PDF de fin de chantier, la première photo est mise sur la page du titre (plus de page « PHOTOS » vide).
+  • Le cadre des PDF affiche en bas une ligne « Infos appareil » (téléphone, navigateur, partage par mail oui/non, appli installée, version) : en cas de souci, envoyer une capture au bureau.
+
+- VERSION 20 (10/11/2026) :
+  • L’onglet 🏢 Bureau passe en premier. Les services sont partout dans le même ordre : chaudière, chauffe-eau gaz, chauffe-eau électrique, radiateurs.
+  • NOUVEAU — Page client « entretien.html » : le client remplit lui-même sa demande d’entretien sur son téléphone (coordonnées, appareil, visite ou contrat, options, photos), voit son devis, accepte les conditions générales, signe avec le doigt et nous l’envoie par mail (travaux@decif.fr). S’il ne connaît pas son appareil, il envoie seulement sa demande avec les photos.
+    Bureau → Un entretien : « Envoyer le lien par SMS / par mail » (le lien préremplit nom, téléphone, adresse), « Remplir avec le client (sur ce téléphone) », et « Importer la demande reçue d’un client (PDF) » qui remplit tout. Le PDF signé reçu = preuve de l’accord, à archiver dans le porte-documents puis saisir dans Extrabat.
+    Technicien : bouton « 🧰 Le client veut un entretien » sous le type d’intervention, pour remplir la demande avec le client (règlement sur place possible).
+  • NOUVEAU — Bureau → bouton « 🧰 Un entretien » (en haut) : visite d’entretien ponctuelle ou contrat, sans déplacement.
+    1. Quel appareil ? Si le client sait : condensation, basse NOx, chauffe-bain ou chauffe-eau électrique → on enchaîne tout de suite. S’il ne sait pas : « Il ne sait pas » → mail pour demander les photos + PDF pour le porte-documents (avec le bouton « OUVRIR LE DOSSIER ENTRETIEN »). Quand les photos arrivent : ouvrir ce PDF, toucher le bouton, regarder les photos (si pas clair : ChatGPT ou un responsable) et choisir l’appareil. Pompe à chaleur / clim : on envoie le lien du partenaire.
+    2. Visite ponctuelle ou contrat (prix sur les boutons). 3. Options : ballon UPEC, ramonage 69 €. 4. Règlement (virement, lien de paiement, sur place en exception) → « Créer le devis » + mail d’envoi au client.
+    Le devis indique le prix, ce qui est compris, ce qui est payant en plus, si la visite peut être refusée (vétusté, normes : 79 € de déplacement, ou visite ponctuelle à la place du contrat), les rappels de décrets, le règlement ; il est suivi des conditions générales d’entretien à signer. Accord du client : devis signé en photo, ou réponse « Bon pour accord » par mail, à archiver dans le porte-documents.
+    Tarifs DECIF TTC — visite / contrat : basse NOx 138 / 150 € (UPEC 178 €) ; condensation 150 / 170 € (UPEC 210 €, TVA 5,5 %) ; chauffe-bain 114 / 135 € ; chauffe-eau électrique : contrat seulement, 120 €. Ramonage en option : 69 € (basse NOx et chauffe-bain). Déplacement non justifié : 140 € (contrat) ou 79 € (sans contrat).
+    Codes Extrabat à créer : voir Codes_Extrabat_a_creer_DECIF_V21_entretien.
+  • Ramonage : le rappel (69 € TTC/an, décret n° 2023-641) est aussi mis pour un chauffe-bain raccordé à une cheminée. Prix de l’entretien proposé après la pose : chauffe-bain 135 €, basse température 150 € (178 € avec UPEC), condensation 170 € (210 € avec UPEC).
+
+  • Vérification complète, service par service (chauffe-bain gaz, chauffe-eau électrique, radiateurs) : plus aucune question ni aucun texte sur une chaudière quand on a choisi un autre service, à l’écran comme dans les PDF.
+  • Chauffe-bain gaz : si on retouchait la marque ou le type, l’appli repassait en « chaudière » (photos, forfait, électricité, aide GRDF…). Corrigé : le chauffe-bain reste un chauffe-bain, la marque reste ELM Leblanc (seule marque de chauffe-bain proposée).
+  • Chauffe-bain gaz : la « génération de l’ancienne chaudière » n’est plus demandée ; textes de la ventouse et de la cheminée écrits pour le chauffe-eau ; l’adaptateur de sortie chaudière iCONDENS et le neutraliseur de condensats ne sont plus proposés.
+  • Compte rendu du devis (chauffe-bain) : « Ancien chauffe-eau », « Le chauffe-eau proposé », « L’eau chaude sera coupée (une demi-journée) ».
+  • Fin de chantier chauffe-bain : la fiche Visa PG indique « Chauffe-eau : … posé le … » ; le dossier bureau dit « dossier chauffe-eau ».
+  • Fiche de préparation : l’explication du coût de la main-d’œuvre ne parle plus que du service choisi.
+
+- VERSION 19 (28/10/2026) :
+  • Photos plus nettes et lisibles : prises en 1600 pixels (au lieu de 1200) avec une meilleure qualité, et imprimées en grand (toute la largeur, presque une page par photo) dans la fiche de préparation et dans le PDF de fin de chantier : on peut zoomer pour lire un compteur ou une plaque signalétique. Les photos sont gardées dans une mémoire réservée à l’appli, avec plus de place. Ne concerne que les nouvelles photos.
+
+- VERSION 18 (28/10/2026) :
+  • Sur Android, si le questionnaire est ouvert dans un navigateur qui ne sait pas partager les PDF (navigateur intégré à Drive, au lecteur PDF, à Gmail…, ou autre que Chrome), le cadre des PDF l’explique et propose « Ouvrir le questionnaire dans Chrome ». À faire une fois sur chaque Android : ouvrir le lien dans Chrome, menu ⋮ → « Installer l’application », puis toujours passer par l’icône « DECIF Visite ».
+
+VERSION 29 (20/11/2026) — À FAIRE SUIVRE À JB : mettre en ligne index.html, entretien.html et sw.js
+-------------------------------------------------------------------------------------------------
+- Nouvel écran d'ACCUEIL : on choisit Bureau ou Technicien, puis le service.
+  Bureau : Chaudière, Chauffe-eau gaz, Chauffe-eau électrique, Radiateurs, Plomberie sanitaire,
+  Salle de bains, Autres travaux, Entretien / contrat (+ « Un contrat : comment faire »,
+  « Mail d'installation », « Reprendre un dossier », « Fin de chantier »).
+  Technicien : Continuer le dossier en cours, Pré-visite / devis, Le client veut un entretien,
+  Fin de chantier, Reprendre un dossier.
+- Bouton « 🏠 Accueil » en haut de chaque écran.
+- Les liens envoyés (dossier technicien, fin de chantier, entretien) ouvrent toujours directement le dossier.
+- Plomberie sanitaire / Salle de bains / Autres travaux : le bureau envoie un lien « demande + photos »
+  au client OU au technicien (sur place). Retour : PDF « 1 - NOM Prénom - Demande ... - date.pdf ».
+  Pas de fiche Extrabat avant le devis signé (ensuite DOSSIER CHANTIER).
+- « Mail d'installation » : texte à copier pour un nouvel utilisateur (ordinateur, Android, iPhone).
+- Aucun changement dans les calculs, les devis ni la fiche 3.
+
+VERSION 29 — COMPLÉMENTS DU 20/11/2026 AU SOIR (même version, pas encore en ligne)
+- Accueil Bureau par FAMILLES d'appareils (Chaudière, Chauffe-eau gaz, Chauffe-eau électrique, Radiateurs,
+  Plomberie sanitaire, Salle de bains, Autres travaux). Dans chaque famille : 1. Dépannage, 2. Entretien / contrat
+  (chaudière, chauffe-bain, chauffe-eau électrique), 3. Travaux.
+- Question « Le client a-t-il un contrat DECIF ? » au début du dépannage et de l'entretien.
+  Entretien + Oui = pas de nouveau devis (fiche CONTRATS, planifier la visite).
+- Dépannage : sous contrat = compris (pièces en plus) ; hors contrat = 160 € TTC + proposer le contrat.
+  Message pour le technicien avec le lien « fiche de dépannage » (remplie sur place, signée par le client,
+  PDF au bureau) ; lien photos pour le client. Technicien : bouton « Dépannage » dans son accueil.
+- Entretien, nouvelle grille TTC (logement > 2 ans) — visite / contrat :
+  basse température 125 / 150 (10 %) ; condensation 130 / 170 (5,5 %) ; ballon intégré BT 150 / 185, condensation 155 / 205 ;
+  ballon UPEC BT 170 / 210, condensation 175 / 230 ; chauffe-bain 115 / 140 ; chauffe-eau électrique contrat 120.
+  Logement neuf ou société : 20 %, même HT, TTC arrondi aux 5 €. Ramonage 69 € (75 € à 20 %).
+- Ballon : chaudière seule / ballon intégré / ballon séparé UPEC / « on ne sait pas » (prix chaudière seule +
+  cadre « supplément selon votre installation » sur le devis, confirmé par le technicien en arrivant).
+- Fiche interne : « Durée à bloquer dans l'agenda » (BT 1 h, condensation 1 h 15, + 15 min ballon intégré,
+  + 30 min UPEC, + 30 min ramonage, chauffe-bain 45 min, chauffe-eau électrique 30 min).
+- Conditions du contrat : 1 an à partir du règlement, pas de reconduction automatique (relance par DECIF),
+  période non réglée non couverte, année sautée = prix revu possible. Déplacement non justifié et entretien
+  impossible : 89 € TTC (code Extrabat DEPLACEMENT_89 à créer à la place de DEPLACEMENT_79).
+- Page client entretien simplifiée : coordonnées (obligatoires : nom, téléphone, e-mail, code postal, étage,
+  ascenseur dès le 1er), « Votre logement » (particulier / société, plus de 2 ans ?), photos (l'étiquette surtout),
+  puis « J'envoie, DECIF s'occupe de mon devis » ou « Je connais mon appareil : voir mon devis ».
+- Technicien : Yanis MELAOUI ajouté à la liste.
